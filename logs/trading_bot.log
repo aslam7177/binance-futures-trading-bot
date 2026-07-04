@@ -13,13 +13,11 @@
 2026-07-04 11:24:18,543 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001, Price=60000.0
 2026-07-04 11:24:19,567 | INFO | LIMIT Order Response | {'orderId': 18885231666, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ98556a9549e0f1a2fb52b6', 'price': '60000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783144458605}
 2026-07-04 11:25:34,900 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
-2026-07-04 11:25:34,900 | ERROR | MARKET Order Failed | APIError(code=-1000): error
 2026-07-04 11:25:34,902 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=70000
 2026-07-04 11:25:34,902 | INFO | LIMIT Order Response | {'orderId': 456, 'status': 'NEW'}
 2026-07-04 11:25:34,902 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
 2026-07-04 11:25:34,902 | INFO | MARKET Order Response | {'orderId': 123, 'status': 'NEW'}
 2026-07-04 11:31:41,374 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
-2026-07-04 11:31:41,374 | ERROR | MARKET Order Failed | APIError(code=-1000): error
 2026-07-04 11:31:41,375 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=70000
 2026-07-04 11:31:41,375 | INFO | LIMIT Order Response | {'orderId': 456, 'status': 'NEW'}
 2026-07-04 11:31:41,377 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
@@ -29,7 +27,6 @@
 2026-07-04 11:33:40,696 | INFO | MARKET Order Request | Symbol=ETHUSDT, Side=BUY, Quantity=0.02
 2026-07-04 11:33:41,938 | INFO | MARKET Order Response | {'orderId': 11791521534, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJc01e7ca4983c9da289acfa', 'price': '0.00', 'origQty': '0.020', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783145020982}
 2026-07-04 11:40:58,738 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
-2026-07-04 11:40:58,739 | ERROR | MARKET Order Failed | APIError(code=-1000): error
 2026-07-04 11:40:58,741 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=70000
 2026-07-04 11:40:58,741 | INFO | LIMIT Order Response | {'orderId': 456, 'status': 'NEW'}
 2026-07-04 11:40:58,744 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
@@ -39,14 +36,17 @@
 2026-07-04 11:54:38,263 | INFO | STOP_MARKET Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, StopPrice=60000.0
 2026-07-04 11:54:39,359 | INFO | STOP_MARKET Order Response | {'algoId': 1000000125041911, 'clientAlgoId': 'x-Cb7ytekJbe83be4875d29ba9bb60ad', 'algoType': 'CONDITIONAL', 'orderType': 'STOP_MARKET', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0010', 'algoStatus': 'NEW', 'triggerPrice': '60000.00', 'price': '0.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783146278367, 'updateTime': 1783146278371, 'triggerTime': 0, 'goodTillDate': 0}
 2026-07-04 11:55:07,318 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
-2026-07-04 11:55:07,318 | ERROR | MARKET Order Failed | APIError(code=-1000): error
 2026-07-04 11:55:07,319 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=70000
 2026-07-04 11:55:07,319 | INFO | LIMIT Order Response | {'orderId': 456, 'status': 'NEW'}
 2026-07-04 11:55:07,320 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
 2026-07-04 11:55:07,320 | INFO | MARKET Order Response | {'orderId': 123, 'status': 'NEW'}
 2026-07-04 12:26:19,100 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
-2026-07-04 12:26:19,110 | ERROR | MARKET Order Failed | APIError(code=-1000): error
 2026-07-04 12:26:19,111 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=70000
 2026-07-04 12:26:19,111 | INFO | LIMIT Order Response | {'orderId': 456, 'status': 'NEW'}
 2026-07-04 12:26:19,112 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
 2026-07-04 12:26:19,112 | INFO | MARKET Order Response | {'orderId': 123, 'status': 'NEW'}
+2026-07-04 13:17:44,701 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-07-04 13:17:44,702 | INFO | LIMIT Order Request | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=70000
+2026-07-04 13:17:44,702 | INFO | LIMIT Order Response | {'orderId': 456, 'status': 'NEW'}
+2026-07-04 13:17:44,702 | INFO | MARKET Order Request | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-07-04 13:17:44,702 | INFO | MARKET Order Response | {'orderId': 123, 'status': 'NEW'}
